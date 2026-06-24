@@ -1,0 +1,18 @@
+/* Efecto de cristal translúcido (Glassmorphism) para tarjetas oscuras */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+/* Fondo del banner principal con overlay azul marino elegante */
+.hero-bg {
+    background: linear-gradient(rgba(13, 27, 42, 0.85), rgba(13, 27, 42, 0.95)), 
+                url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') 
+                center/cover no-repeat fixed;
+}
+
+/* Transición suave global para el cambio de modo claro a oscuro */
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}

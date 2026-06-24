@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justicia Prime | Excelencia Jurídica</title>
+    <meta name="description" content="Estudio Jurídico Justicia Prime - Especialistas en Derecho Penal, Civil y de Familia en Lima, Perú.">
+    
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animations CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { navy: '#0D1B2A', gold: '#D4AF37', lightbg: '#F8F9FA' },
+                    fontFamily: { serif: ['"Playfair Display"', 'serif'], sans: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+
+    <!-- VÍNCULO A TU ARCHIVO CSS PROPIO -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans text-gray-800 bg-white dark:bg-navy dark:text-white transition-colors duration-300">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/90 dark:bg-navy/90 backdrop-blur-md shadow-md transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <i class="fa-solid fa-scale-balanced text-gold text-2xl"></i>
+                    <span class="font-serif font-bold text-2xl tracking-wider dark:text-white">JUSTICIA <span class="text-gold">PRIME</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#inicio" class="hover:text-gold transition-colors font-medium">Inicio</a>
+                    <a href="#nosotros" class="hover:text-gold transition-colors font-medium">Nosotros</a>
+                    <a href="#servicios" class="hover:text-gold transition-colors font-medium">Servicios</a>
+                    <a href="#elegirnos" class="hover:text-gold transition-colors font-medium">¿Por qué elegirnos?</a>
+                    <a href="#contacto" class="hover:text-gold transition-colors font-medium">Contacto</a>
+                    <button id="theme-toggle" class="text-gray-500 dark:text-gray-400 hover:text-gold dark:hover:text-gold transition-colors">
+                        <i id="theme-toggle-dark-icon" class="fa-solid fa-moon text-xl hidden"></i>
+                        <i id="theme-toggle-light-icon" class="fa-solid fa-sun text-xl hidden"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up" data-aos-duration="1000">
+            <i class="fa-solid fa-gavel text-gold text-5xl mb-6"></i>
+            <h1 class="text-4xl md:text-6xl font-serif font-bold text-white mb-4 tracking-wide">
+                JUSTICIA <span class="text-gold">PRIME</span>
+            </h1>
+            <h2 class="text-xl md:text-3xl text-gray-300 font-serif italic mb-6">"Excelencia Jurídica, Defensa con Integridad."</h2>
+            <p class="mt-4 text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-10 font-light">
+                Brindamos asesoría y representación legal con profesionalismo, ética y compromiso, ofreciendo soluciones eficaces en Derecho Penal, Derecho Civil y Derecho de Familia.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contacto" class="bg-gold hover:bg-yellow-600 text-white px-8 py-3 rounded-sm font-semibold transition-all shadow-lg hover:shadow-gold/50">Agendar Consulta</a>
+                <a href="#contacto" class="border border-gold text-gold hover:bg-gold hover:text-white px-8 py-3 rounded-sm font-semibold transition-all">Contáctanos</a>
+                <a href="https://wa.me/51999999999" target="_blank" class="bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-sm font-semibold transition-all shadow-lg flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section id="nosotros" class="py-20 bg-lightbg dark:bg-[#0a1520]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-navy dark:text-white mb-4">Quiénes <span class="text-gold">Somos</span></h2>
+                <div class="h-1 w-20 bg-gold mx-auto mb-6"></div>
+                <p class="text-lg max-w-4xl mx-auto text-gray-600 dark:text-gray-300">
+                    JUSTICIA PRIME es un estudio jurídico comprometido con la defensa de los derechos y la búsqueda de soluciones legales eficaces. Nuestro trabajo se fundamenta en la ética profesional, la transparencia y la excelencia jurídica, brindando un servicio personalizado y de alta calidad a cada cliente.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 mt-12">
+                <div class="bg-white dark:bg-navy p-8 rounded-lg shadow-xl hover:-translate-y-2 transition-transform duration-300 border-t-4 border-gold" data-aos="fade-right">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-6 overflow-hidden border-2 border-gold flex items-center justify-center">
+                        <i class="fa-solid fa-user-tie text-4xl text-gray-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-center mb-2">Maycol Calloapaza Sucasca</h3>
+                    <p class="text-gold text-center font-medium mb-4">Abogado Fundador</p>
+                    <p class="text-gray-600 dark:text-gray-300 text-center text-sm">Abogado y asesor jurídico comprometido con la defensa de los derechos de sus patrocinados, ofreciendo soluciones legales con responsabilidad y profesionalismo.</p>
+                </div>
+                <div class="bg-white dark:bg-navy p-8 rounded-lg shadow-xl hover:-translate-y-2 transition-transform duration-300 border-t-4 border-gold" data-aos="fade-left">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-6 overflow-hidden border-2 border-gold flex items-center justify-center">
+                        <i class="fa-solid fa-user-tie text-4xl text-gray-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-center mb-2">Diego Rojas Miranda</h3>
+                    <p class="text-gold text-center font-medium mb-4">Abogado Especialista</p>
+                    <p class="text-gray-600 dark:text-gray-300 text-center text-sm">Abogado y asesor jurídico especializado en la atención personalizada y en la búsqueda de soluciones jurídicas eficaces y oportunas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="py-20 bg-white dark:bg-navy">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold mb-4">Nuestros <span class="text-gold">Servicios</span></h2>
+                <div class="h-1 w-20 bg-gold mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Penal -->
+                <div class="p-8 border border-gray-200 dark:border-gray-700 rounded-lg hover:shadow-2xl hover:border-gold transition-all duration-300 group dark:bg-[#0a1520]" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-handcuffs text-4xl text-gold mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="text-xl font-bold mb-4 font-serif">Derecho Penal</h3>
+                    <ul class="space-y-3 text-gray-600 dark:text-gray-300 text-sm">
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Defensa técnica especializada.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Patrocinio en investigaciones fiscales.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Procesos penales.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Denuncias y querellas.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Asesoría preventiva.</li>
+                    </ul>
+                </div>
+
+                <!-- Civil -->
+                <div class="p-8 border border-gray-200 dark:border-gray-700 rounded-lg hover:shadow-2xl hover:border-gold transition-all duration-300 group dark:bg-[#0a1520]" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-solid fa-file-contract text-4xl text-gold mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="text-xl font-bold mb-4 font-serif">Derecho Civil</h3>
+                    <ul class="space-y-3 text-gray-600 dark:text-gray-300 text-sm">
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Obligaciones y contratos.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Indemnización por daños y perjuicios.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Prescripción adquisitiva.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Sucesiones.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Procesos civiles.</li>
+                    </ul>
+                </div>
+
+                <!-- Familia -->
+                <div class="p-8 border border-gray-200 dark:border-gray-700 rounded-lg hover:shadow-2xl hover:border-gold transition-all duration-300 group dark:bg-[#0a1520]" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fa-solid fa-people-roof text-4xl text-gold mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="text-xl font-bold mb-4 font-serif">Derecho de Familia</h3>
+                    <ul class="space-y-3 text-gray-600 dark:text-gray-300 text-sm">
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Divorcio.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Tenencia y régimen de visitas.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Alimentos.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Unión de hecho.</li>
+                        <li><i class="fa-solid fa-check text-gold mr-2"></i> Filiación y reconocimiento.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por qué elegirnos -->
+    <section id="elegirnos" class="py-20 bg-navy text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 opacity-10 pointer-events-none text-[30rem] -mt-32 -mr-20">
+            <i class="fa-solid fa-scale-balanced"></i>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold mb-6">¿Por qué <span class="text-gold">Elegirnos?</span></h2>
+                    <p class="text-gray-300 mb-8">Nuestra firma se distingue por la excelencia y la protección implacable de sus intereses.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-gold"></i> Atención personalizada</div>
+                        <div class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-gold"></i> Ética y transparencia</div>
+                        <div class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-gold"></i> Compromiso</div>
+                        <div class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-gold"></i> Soluciones eficaces</div>
+                        <div class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-gold"></i> Profesionalismo</div>
+                        <div class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-gold"></i> Defensa integral</div>
+                    </div>
+                </div>
+                <div data-aos="fade-left" class="glass-card p-8 rounded-lg">
+                    <h3 class="text-xl font-bold font-serif mb-6 text-gold">Preguntas Frecuentes</h3>
+                    <div class="space-y-4">
+                        <details class="group bg-navy/50 p-4 rounded border border-gray-700 cursor-pointer">
+                            <summary class="font-medium list-none flex justify-between items-center">
+                                ¿Cómo puedo agendar una cita? <i class="fa-solid fa-chevron-down text-gold group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <p class="text-sm text-gray-300 mt-3">Puede contactarnos a través de nuestro formulario o WhatsApp.</p>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-20 bg-lightbg dark:bg-[#0a1520]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right" class="space-y-8">
+                    <h2 class="text-3xl font-serif font-bold">Contacto</h2>
+                    <p><i class="fa-solid fa-location-dot text-gold mr-2"></i> Lima - Perú</p>
+                    <p><i class="fa-solid fa-envelope text-gold mr-2"></i> justiciaprime59@gmail.com</p>
+                    <p><i class="fa-solid fa-clock text-gold mr-2"></i> Lunes a Viernes (08:30 a.m. - 05:00 p.m.)</p>
+                </div>
+                <div data-aos="fade-left">
+                    <form class="bg-white dark:bg-navy p-8 rounded-lg shadow-lg border border-gray-100 dark:border-gray-800">
+                        <input type="text" placeholder="Nombre" class="w-full mb-4 px-4 py-2 rounded bg-gray-50 dark:bg-gray-800 border" required>
+                        <input type="email" placeholder="Correo" class="w-full mb-4 px-4 py-2 rounded bg-gray-50 dark:bg-gray-800 border" required>
+                        <textarea placeholder="Mensaje" rows="4" class="w-full mb-6 px-4 py-2 rounded bg-gray-50 dark:bg-gray-800 border" required></textarea>
+                        <button type="submit" class="w-full bg-navy dark:bg-gold text-white font-bold py-3 rounded">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy border-t border-gray-800 py-8 text-center text-gray-400 text-sm">
+        <p>&copy; 2026 JUSTICIA PRIME. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Flotantes -->
+    <a href="https://wa.me/51999999999" target="_blank" class="fixed bottom-6 left-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-xl z-50"><i class="fa-brands fa-whatsapp"></i></a>
+    <button id="btn-top" onclick="window.scrollTo(0,0)" class="fixed bottom-6 right-6 bg-navy border border-gold text-gold w-12 h-12 rounded flex items-center justify-center text-xl shadow-xl z-50 opacity-0 pointer-events-none"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- SCRIPTS EXTERNOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- VÍNCULO A TU ARCHIVO JAVASCRIPT PROPIO -->
+    <script src="script.js"></script>
+</body>
+</html>
